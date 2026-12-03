@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="14dp"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header & Butang Kemaskini -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="VPN Node Maker"
+                    android:textColor="#F8FAFC"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Versi 2.0"
+                    android:textColor="#94A3B8"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCheckUpdate"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Kemaskini"
+                android:textSize="12sp"
+                android:backgroundTint="#2563EB"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Bar Tab 4 Mod -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnTab3xui"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="3X-UI"
+                android:textSize="11sp"
+                android:padding="2dp"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnTabVps"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="SSH/WG"
+                android:textSize="11sp"
+                android:padding="2dp"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnTabFree"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Percuma"
+                android:textSize="11sp"
+                android:padding="2dp"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnTabManual"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Manual"
+                android:textSize="11sp"
+                android:padding="2dp" />
+        </LinearLayout>
+
+        <!-- PANEL 1: 3X-UI API -->
+        <LinearLayout
+            android:id="@+id/panel3xui"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Penjana Akaun Hidup 3X-UI (VLESS / VMess)"
+                android:textColor="#34D399"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et3xUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="URL Panel (cth: http://1.2.3.4:2053)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/et3xUser"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Username Panel"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/et3xPass"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Password Panel"
+                    android:inputType="textPassword"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn3xLoadInbounds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sambung &amp; Muat Senarai Inbound"
+                android:backgroundTint="#334155"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinner3xInbound"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:background="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et3xRemark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Klien (cth: pelanggan01)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/et3xGb"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Had GB (0=Tiada)"
+                    android:inputType="number"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/et3xDays"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Tempoh Hari (cth: 30)"
+                    android:inputType="number"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et3xSni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="SNI / Host Bug Tambahan (pilihan)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btn3xGenerate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Jana Akaun Hidup (3X-UI)"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <!-- PANEL 2: VPS API (SSH & WIREGUARD) -->
+        <LinearLayout
+            android:id="@+id/panelVps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Penjana Akaun Hidup VPS (SSH &amp; WireGuard)"
+                android:textColor="#34D399"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etVpsUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="URL VPS API (cth: http://IP-VPS:8088)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etVpsKey"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="API Key Rahsia VPS"
+                android:inputType="textPassword"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinnerVpsProto"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:background="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etVpsName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Klien / Username SSH"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/etVpsPass"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="Password SSH (kosong = auto)"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/etVpsDays"
+                    android:layout_width="110dp"
+                    android:layout_height="wrap_content"
+                    android:hint="Hari (30)"
+                    android:inputType="number"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etVpsSni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="DNS WireGuard / Nota Tambahan (pilihan)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnVpsGenerate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Jana Akaun Hidup (VPS)"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <!-- PANEL 3: AUTO-FETCH PERCUMA + PING -->
+        <LinearLayout
+            android:id="@+id/panelFree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Auto-Tarik Nod Percuma &amp; Uji TCP Ping"
+                android:textColor="#34D399"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etSubUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="URL Subscription (Raw / Base64 VLESS &amp; VMess)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:textSize="13sp"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinnerFreeFilter"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:background="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnFreeFetch"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Tarik &amp; Uji Ping Aktif"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvFreeStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tekan butang di atas untuk mengimbas nod hidup."
+                android:textColor="#94A3B8"
+                android:textSize="12sp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:id="@+id/llFreeResults"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="10dp" />
+        </LinearLayout>
+
+        <!-- PANEL 4: MANUAL OFFLINE -->
+        <LinearLayout
+            android:id="@+id/panelManual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Penjana Format Manual (Offline)"
+                android:textColor="#34D399"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner
+                android:id="@+id/spinnerProtocol"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:background="#1E293B"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etRemark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Node / Remark"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etHost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Server IP / Domain"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etPort"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Port (443, 51820, 22)"
+                android:inputType="number"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/etAuth1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="UUID / Private Key / Username"
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#64748B"
+                    android:background="#1E293B"
+                    android:padding="10dp"
+                    android:layout_marginEnd="6dp" />
+
+                <Button
+                    android:id="@+id/btnGenUuid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:text="UUID" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etAuth2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="SNI / Public Key Server / Password"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etExtra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="WS Path (/vless) / Client IP (10.66.66.2/32)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:background="#1E293B"
+                android:padding="10dp"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btnGenerate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Jana Konfigurasi &amp; QR"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+        </LinearLayout>
+
+        <!-- BAHAGIAN OUTPUT BERSAMA -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sedia."
+            android:textColor="#38BDF8"
+            android:textSize="12sp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etOutput"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:gravity="top|start"
+            android:hint="Hasil konfigurasi aktif akan dipaparkan di sini..."
+            android:textColor="#34D399"
+            android:textColorHint="#475569"
+            android:background="#020617"
+            android:padding="10dp"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <Button
+                android:id="@+id/btnCopy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Salin"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnExport"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Simpan Fail"
+                android:layout_marginStart="6dp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/ivQrCode"
+            android:layout_width="230dp"
+            android:layout_height="230dp"
+            android:layout_gravity="center_horizontal"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:visibility="gone"
+            android:contentDescription="QR Code Konfigurasi"
+            android:layout_marginBottom="24dp" />
+
+    </LinearLayout>
+</ScrollView>
